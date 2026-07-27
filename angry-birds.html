@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>愤怒的小鸟</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link href="style/angry-birds.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+  <div class="ab-shell">
+    <header class="ab-header">
+      <a class="ab-back" href="index.html">← 2048</a>
+      <h1 class="ab-brand">愤怒的小鸟</h1>
+      <div class="ab-stats">
+        <div class="ab-stat">
+          <span class="ab-stat-label">关卡</span>
+          <span id="level-display">1</span>
+        </div>
+        <div class="ab-stat">
+          <span class="ab-stat-label">分数</span>
+          <span id="score-display">0</span>
+        </div>
+        <div class="ab-stat ab-birds-left">
+          <span class="ab-stat-label">小鸟</span>
+          <span id="birds-display">3</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="ab-main">
+      <canvas id="game-canvas" width="960" height="540"></canvas>
+      <div id="overlay" class="ab-overlay">
+        <div class="ab-overlay-card">
+          <p id="overlay-title" class="ab-overlay-title">愤怒的小鸟</p>
+          <p id="overlay-text" class="ab-overlay-text">拉开弹弓，打飞小猪！</p>
+          <button id="overlay-btn" class="ab-btn" type="button">开始游戏</button>
+        </div>
+      </div>
+    </main>
+
+    <p class="ab-hint">拖动小鸟拉开弹弓，松手发射。摧毁所有小猪即可过关。</p>
+  </div>
+
+  <script src="js/angry_birds.js"></script>
+</body>
+</html>
