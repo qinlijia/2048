@@ -529,9 +529,15 @@
   window.addEventListener("touchend", onPointerUp);
 
   overlayBtn.addEventListener("click", function () {
-    if (state === "menu" || state === "lost" || (state === "won" && levelIndex >= LEVELS.length - 1)) {
+    if (state === "menu" || (state === "won" && levelIndex >= LEVELS.length - 1)) {
       levelIndex = 0;
       score = 0;
+      hideOverlay();
+      loadLevel(levelIndex);
+      return;
+    }
+    if (state === "lost") {
+      // Retry current level, keep cumulative score from previous clears
       hideOverlay();
       loadLevel(levelIndex);
       return;

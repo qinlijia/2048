@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>午夜倾心 · 成人互动</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link href="style/velvet.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+  <div id="age-gate" class="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="age-card">
+      <p class="age-kicker">18+</p>
+      <h1 id="age-title" class="age-title">午夜倾心</h1>
+      <p class="age-copy">本页包含成人向浪漫互动内容，仅限年满 18 岁的用户进入。</p>
+      <div class="age-actions">
+        <button id="age-enter" class="btn btn-primary" type="button">我已满 18 岁</button>
+        <a class="btn btn-ghost" href="index.html">离开</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="app" class="app is-locked" hidden>
+    <header class="topbar">
+      <a class="nav-link" href="index.html">← 2048</a>
+      <p class="brand">午夜倾心</p>
+      <a class="nav-link" href="angry-birds.html">小鸟 →</a>
+    </header>
+
+    <section class="stage">
+      <div class="heroine" aria-hidden="true">
+        <div class="heroine-glow"></div>
+        <div class="heroine-figure">
+          <div class="hair hair-back"></div>
+          <div class="neck"></div>
+          <div class="shoulder left"></div>
+          <div class="shoulder right"></div>
+          <div class="dress"></div>
+          <div class="cleavage"></div>
+          <div class="face">
+            <div class="brow left"></div>
+            <div class="brow right"></div>
+            <div class="eye left"><span></span></div>
+            <div class="eye right"><span></span></div>
+            <div class="blush left"></div>
+            <div class="blush right"></div>
+            <div class="nose"></div>
+            <div class="mouth"></div>
+          </div>
+          <div class="hair hair-front"></div>
+          <div class="earring left"></div>
+          <div class="earring right"></div>
+        </div>
+        <div class="perfume"></div>
+      </div>
+
+      <div class="panel">
+        <div class="meter" aria-label="心动值">
+          <span class="meter-label">心动</span>
+          <div class="meter-track">
+            <div id="heat-bar" class="meter-fill"></div>
+          </div>
+          <span id="heat-value" class="meter-value">0</span>
+        </div>
+
+        <p id="speaker" class="speaker">林晚</p>
+        <p id="dialogue" class="dialogue">……你来了。今晚的酒吧只剩我们两个座位。</p>
+
+        <div id="choices" class="choices"></div>
+
+        <div id="ending" class="ending is-hidden">
+          <p id="ending-title" class="ending-title"></p>
+          <p id="ending-text" class="ending-text"></p>
+          <button id="restart-btn" class="btn btn-primary" type="button">再来一次</button>
+        </div>
+      </div>
+    </section>
+
+    <p class="footnote">虚构角色 · 成人浪漫互动 · 不含真实人物影像</p>
+  </div>
+
+  <script src="js/velvet.js"></script>
+</body>
+</html>
